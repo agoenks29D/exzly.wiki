@@ -1,1 +1,8 @@
-- [Home](https://github.com/agoenks29D/exzly/wiki)
+# 📘 Exzly Documentation
+
+- [🏠 Home](Home)
+- [🚀 Getting Started](Getting-Started)
+- [🔧 Deployment Guide](Deployment-Guide)
+- [📦 Feature Branches](Feature-Branches)
+- [💰 Premium Features](Premium-Features)
+- [❓ FAQ](FAQ)

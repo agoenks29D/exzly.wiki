@@ -2,8 +2,7 @@
   <img src="images/Exzly.png" height="300" alt="Exzly Logo">
 </p>
 
-**Exzly** is a modular, scalable, and developer-friendly base project built with **Node.js** and **Express.js**.  
-It is designed as a reusable boilerplate to help developers quickly build production-ready web applications by providing essential features such as:
+**Exzly** is a modular, scalable, and developer-friendly base project built with **Node.js** and **Express.js**. It is designed as a reusable boilerplate to help developers quickly build production-ready web applications by providing essential features such as:
 
 - 🧑‍💼 Built-in User Management
 - 🔀 Modular Architecture with Git-based Feature Branching
@@ -11,13 +10,13 @@ It is designed as a reusable boilerplate to help developers quickly build produc
 
 Instead of reinventing the wheel for every project, developers can simply clone Exzly, pick the features they want from the available branches, and start building right away.
 
-# 🌱 Project Vision
+## 🌱 Project Vision
 
 > **"One codebase, many possibilities."**
 
 Exzly aims to simplify the repetitive setup phase of backend development by offering a strong, extensible starting point.
 
-# 🌳 Core Features
+## 🌳 Core Features
 
 - ✅ Built-in User Management (Authentication, Roles, Permissions)
 - 🔄 Environment-based Configuration System
@@ -26,7 +25,7 @@ Exzly aims to simplify the repetitive setup phase of backend development by offe
 - 📦 Sequelize ORM for database operations
 - 🧪 Jest & Supertest for writing API tests
 
-# 🌿 Feature Branches
+## 🌿 Feature Branches
 
 Below is a list of **feature branches** available in this repository (subject to update as the project evolves):
 
@@ -40,7 +39,7 @@ Below is a list of **feature branches** available in this repository (subject to
 | `feature/object-storage`    | Integration with object storage (e.g., S3, MinIO) |
 | ...and more...              | More features planned or in progress              |
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 > ⚠️ Note: Some feature branches may introduce structural changes or add new directories to support their respective features. However, the base project (i.e., the main branch) follows the standardized structure shown below:
 
@@ -66,7 +65,7 @@ Below is a list of **feature branches** available in this repository (subject to
      └─ web/               # Public site templates
 ```
 
-# ⚙️ Project Environment
+## ⚙️ Project Environment
 
 > ⚠️ Note: Environment variables may vary across branches depending on the feature requirements (e.g., integrations with third-party
 > services like Firebase, Web Push, or payment gateways). Below is the base environment configuration used in the main branch:
